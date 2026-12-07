@@ -1,0 +1,45 @@
+@import './claymorphism.css';
+@import './animations.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    @apply bg-[#FDFBF7] text-[#1F2430] font-sans antialiased;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(circle at 12% 18%, rgba(163, 22, 33, 0.045) 0%, transparent 42%),
+      radial-gradient(circle at 88% 42%, rgba(163, 22, 33, 0.05) 0%, transparent 44%),
+      radial-gradient(circle at 20% 82%, rgba(245, 196, 49, 0.05) 0%, transparent 38%);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-[#1F2430];
+  }
+
+  img {
+    @apply select-none;
+  }
+}
+
+/* Ensure bottom fixed bar never covers content */
+.main-content-safe-bottom {
+  padding-bottom: calc(5.75rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 768px) {
+  .main-content-safe-bottom {
+    padding-bottom: 6.25rem;
+  }
+}
