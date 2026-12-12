@@ -1,9 +1,10 @@
 export const siteConfig = {
-  title: 'Neyveli Sri Krishna Travels, Transports, Packers & Movers',
-  shortTitle: 'Neyveli SKT',
+  domain: 'https://neyvelisktravelstransportspm.in',
+  title: 'SKT - Sri Krishna Travels, Transports & Packers and Movers in Neyveli',
+  shortTitle: 'SKT Neyveli',
   tagline: 'Your Trusted Partner for Every Journey & Every Move.',
   description:
-    'From comfortable travel to reliable goods transportation and professional packing and moving solutions, Neyveli Sri Krishna Travels is committed to delivering dependable service.',
+    'SKT - Sri Krishna Travels, Transports & Packers and Movers in Neyveli (Vadakuthu, Opp. NLC Arch Gate). AC/Non-AC tourist vehicles, one-way drop taxi, open & container goods transport, and reliable packing & moving.',
   introSection: {
     headingPrefix: 'Your Trusted Partner for',
     headingHighlight: 'Every Journey & Every Move.',

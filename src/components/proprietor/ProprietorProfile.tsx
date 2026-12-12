@@ -54,12 +54,12 @@ export function ProprietorProfile() {
                 <span>Proprietor</span>
               </span>
 
-              <h1
+              <h2
                 id="proprietor-heading"
                 className="mt-3 font-display text-2xl font-extrabold text-brand-ink sm:text-3xl"
               >
                 S. Krishnamoorthy
-              </h1>
+              </h2>
               <p className="mt-1 font-display text-base font-semibold text-brand-maroon sm:text-lg">
                 {contactConfig.proprietorTitle}
               </p>

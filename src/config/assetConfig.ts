@@ -7,6 +7,8 @@ import travels1 from '@assets/Travels/1.jpeg';
 import travels3 from '@assets/Travels/3.jpeg';
 import travels4 from '@assets/Travels/4.jpeg';
 import travels5 from '@assets/Travels/5.jpeg';
+import travels6 from '@assets/Travels/6.jpeg';
+import travels7 from '@assets/Travels/7.jpeg';
 
 import transport2 from '@assets/Transport/2.jpeg';
 import transport3 from '@assets/Transport/3.jpeg';
@@ -36,6 +38,7 @@ import pack10 from '@assets/Pck_&_Mov/10.jpeg';
 import pack11 from '@assets/Pck_&_Mov/11.jpeg';
 import pack12 from '@assets/Pck_&_Mov/12.jpeg';
 import pack13 from '@assets/Pck_&_Mov/13.jpeg';
+import packMaterial from '@assets/Pck_&_Mov/Meterial.jpeg';
 
 import prop1 from '@assets/PROP/1.jpeg';
 import prop2 from '@assets/PROP/2.jpeg';
@@ -56,7 +59,7 @@ export const travelsAssets: GalleryAsset[] = [
   {
     id: 'travels-sedan-fleet',
     src: travels3,
-    alt: 'Lineup of white AC tourist sedans including Maruti Dzire and Toyota Etios',
+    alt: 'Lineup of white AC tourist sedans including Maruti Dzire and Toyota Etios for SKT Travels Neyveli',
     title: 'Tourist Sedan Fleet',
     caption: 'Well-maintained AC / Non-AC sedans ready for outstation & one-way drop trips.',
     category: 'Sedans & Cabs',
@@ -64,7 +67,7 @@ export const travelsAssets: GalleryAsset[] = [
   {
     id: 'travels-innova',
     src: travels4,
-    alt: 'Silver Toyota Innova tourist MPV with roof luggage carrier',
+    alt: 'Silver Toyota Innova tourist MPV with roof luggage carrier from Sri Krishna Travels Neyveli',
     title: 'Toyota Innova MPV',
     caption: 'Spacious family & corporate tourist travel with luggage carrier.',
     category: 'MPV & Family Travel',
@@ -72,7 +75,7 @@ export const travelsAssets: GalleryAsset[] = [
   {
     id: 'travels-urbania',
     src: travels5,
-    alt: 'White Force Urbania luxury tourist traveller van',
+    alt: 'White Force Urbania luxury tourist traveller van from SKT Travels Neyveli',
     title: 'Force Urbania Traveller',
     caption: 'Premium group travel van with comfortable seating and curtains.',
     category: 'Group Travel',
@@ -85,13 +88,29 @@ export const travelsAssets: GalleryAsset[] = [
     caption: 'Direct dispatch from our Neyveli office opposite NLC Arch Gate.',
     category: 'Local & Outstation',
   },
+  {
+    id: 'travels-tourist-coaches',
+    src: travels6,
+    alt: 'Lineup of tourist coach buses for group and tour travel from SKT Travels Neyveli',
+    title: 'Tourist Coaches & Group Buses',
+    caption: 'Colourful tourist coaches available for tours, weddings, and large group outings.',
+    category: 'Coaches & Buses',
+  },
+  {
+    id: 'travels-tempo-traveller',
+    src: travels7,
+    alt: 'White and blue Force Tempo Traveller van with curtained passenger windows from Neyveli SKT Travels',
+    title: 'Force Tempo Traveller Van',
+    caption: 'Comfortable Force Tempo Traveller van ideal for family trips and pilgrimage groups.',
+    category: 'Group Travel',
+  },
 ];
 
 export const transportAssets: GalleryAsset[] = [
   {
     id: 'transport-container-heavy',
     src: transport8,
-    alt: 'Large heavy-duty closed container goods carrier truck',
+    alt: 'Large heavy-duty closed container goods carrier truck from SKT Transports Neyveli',
     title: 'Heavy Closed Container Truck',
     caption: 'Weather-protected closed container body for secure commercial & industrial freight.',
     category: 'Container Vehicles',
@@ -203,6 +222,14 @@ export const transportAssets: GalleryAsset[] = [
 ];
 
 export const packersMoversAssets: GalleryAsset[] = [
+  {
+    id: 'pack-materials-supply',
+    src: packMaterial,
+    alt: 'Protective foam wrap rolls, corrugated cardboard sheets, stretch film rolls, and sealing tapes for SKT Packers and Movers Neyveli',
+    title: 'Quality Packing Materials',
+    caption: 'Foam sheets, corrugated rolls, stretch film, and heavy-duty tapes for safe packing.',
+    category: 'Packing Materials',
+  },
   {
     id: 'pack-bubble-stretch-wrap',
     src: pack1,

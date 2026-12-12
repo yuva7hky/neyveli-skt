@@ -26,7 +26,7 @@ export function HeroBoard({ priority = true, children }: HeroBoardProps) {
             <div className="flex items-center justify-center overflow-hidden rounded-xl border border-brand-maroon/10 bg-white p-1 shadow-sm sm:rounded-2xl sm:p-1.5 lg:col-span-5">
               <img
                 src={brandAssets.boardImage}
-                alt={`${contactConfig.businessName} Official Business Board`}
+                alt={`${contactConfig.businessName} - Official Business Board in Vadakuthu, Neyveli`}
                 loading={priority ? 'eager' : 'lazy'}
                 decoding="async"
                 className="block h-auto max-h-[38dvh] w-full object-contain sm:max-h-[50dvh] lg:max-h-[58dvh]"

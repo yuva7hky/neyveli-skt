@@ -4,7 +4,6 @@ import { Helmet } from 'react-helmet-async';
 import { useReducedMotion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { brandAssets } from '@/config/assetConfig';
-import { contactConfig } from '@/config/contactConfig';
 import { Button } from '@/components/ui/Button';
 
 export function IntroPage() {
@@ -39,11 +38,12 @@ export function IntroPage() {
   return (
     <>
       <Helmet>
-        <title>{contactConfig.businessName}</title>
+        <title>SKT - Sri Krishna Travels, Transports &amp; Packers and Movers in Neyveli</title>
         <meta
           name="description"
-          content="Welcome to Neyveli Sri Krishna Travels, Transports, Packers & Movers."
+          content="Welcome to SKT - Sri Krishna Travels, Transports & Packers and Movers in Neyveli, Tamil Nadu."
         />
+        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/" />
       </Helmet>
 
       <main className="relative flex h-[100dvh] w-full items-center justify-center overflow-hidden bg-white p-0">

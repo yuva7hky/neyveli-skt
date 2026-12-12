@@ -1,3 +1,4 @@
+import { Route } from 'lucide-react';
 import { HeroBoard } from '@/components/home/HeroBoard';
 import { WhatsAppButton } from '@/components/common/WhatsAppButton';
 import { CallButton } from '@/components/common/CallButton';
@@ -10,6 +11,7 @@ interface ServiceHeroProps {
   description: string;
   context: EnquiryPageContext;
   enquiryLabel?: string;
+  highlightNote?: string;
 }
 
 export function ServiceHero({
@@ -18,6 +20,7 @@ export function ServiceHero({
   description,
   context,
   enquiryLabel = 'Enquire Now on WhatsApp',
+  highlightNote,
 }: ServiceHeroProps) {
   return (
     <HeroBoard priority>
@@ -51,6 +54,18 @@ export function ServiceHero({
             className="w-full justify-center px-3 py-1.5 text-[10.5px] sm:w-auto sm:px-5 sm:py-2.5 sm:text-sm"
           />
         </div>
+
+        {highlightNote && (
+          <div className="clay-blush-panel mt-3 flex w-full max-w-xl items-center justify-center gap-2 border border-brand-maroon/20 px-3 py-2 text-center shadow-sm sm:mt-5 sm:gap-2.5 sm:px-4 sm:py-2.5">
+            <Route
+              className="hidden h-4 w-4 shrink-0 text-brand-maroon sm:block"
+              aria-hidden="true"
+            />
+            <p className="font-display text-[10.5px] font-bold leading-snug text-brand-maroon sm:text-sm">
+              {highlightNote}
+            </p>
+          </div>
+        )}
       </div>
     </HeroBoard>
   );

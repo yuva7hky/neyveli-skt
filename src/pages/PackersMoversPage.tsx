@@ -1,7 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { ClipboardList } from 'lucide-react';
 import { packersMoversAssets } from '@/config/assetConfig';
-import { contactConfig } from '@/config/contactConfig';
 import { packersMoversPageData } from '@/config/servicesConfig';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -15,11 +14,12 @@ export function PackersMoversPage() {
   return (
     <>
       <Helmet>
-        <title>Packers &amp; Movers | {contactConfig.shortName}</title>
+        <title>Packers &amp; Movers in Neyveli | SKT Transport &amp; Shifting</title>
         <meta
           name="description"
-          content="Protective household packing, stretch-film wrapping, carton loading, and closed container shifting by Neyveli Sri Krishna Packers & Movers."
+          content="Best packers and movers in Neyveli. Quality packing materials, protective wrapping, closed-container loading, and residential shifting by SKT."
         />
+        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/packers-movers" />
       </Helmet>
 
       <ServiceHero

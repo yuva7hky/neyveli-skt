@@ -11,11 +11,12 @@ export function ProprietorPage() {
   return (
     <>
       <Helmet>
-        <title>Proprietor &amp; Association | {contactConfig.shortName}</title>
+        <title>Proprietor S. Krishnamoorthy &amp; Association | SKT Neyveli</title>
         <meta
           name="description"
-          content={`Proprietor ${contactConfig.proprietorName} and ${contactConfig.associationName} gallery for Neyveli Sri Krishna Travels.`}
+          content={`Proprietor ${contactConfig.proprietorName} and ${contactConfig.associationName} gallery for SKT - Sri Krishna Travels in Neyveli, Tamil Nadu.`}
         />
+        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/proprietor" />
       </Helmet>
 
       <HeroBoard priority>

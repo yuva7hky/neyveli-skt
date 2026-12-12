@@ -75,11 +75,12 @@ Please contact me with further information.`;
   return (
     <>
       <Helmet>
-        <title>Contact Us | {contactConfig.shortName}</title>
+        <title>Contact SKT Neyveli | Sri Krishna Travels &amp; Transport</title>
         <meta
           name="description"
-          content={`Contact ${contactConfig.businessName}. Call ${contactConfig.phoneDisplay}, WhatsApp ${contactConfig.whatsappDisplay}, or email ${contactConfig.email}.`}
+          content={`Contact SKT - ${contactConfig.businessName} at Opp. NLC Arch Gate, Vadakuthu, Neyveli. Call ${contactConfig.phoneDisplay}, WhatsApp ${contactConfig.whatsappDisplay}, or email ${contactConfig.email}.`}
         />
+        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/contact" />
       </Helmet>
 
       <section className="py-7 sm:py-10">

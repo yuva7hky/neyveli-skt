@@ -1,6 +1,5 @@
 import { Helmet } from 'react-helmet-async';
 import { travelsAssets } from '@/config/assetConfig';
-import { contactConfig } from '@/config/contactConfig';
 import { travelsPageData } from '@/config/servicesConfig';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -13,11 +12,12 @@ export function TravelsPage() {
   return (
     <>
       <Helmet>
-        <title>Travel Services | {contactConfig.shortName}</title>
+        <title>Travel Services in Neyveli | SKT Travels &amp; Drop Taxi</title>
         <meta
           name="description"
-          content="AC and Non-AC tourist vehicles, one-way drop taxi services, acting driver services, and vehicle hire from Neyveli Sri Krishna Travels."
+          content="Best travels in Neyveli: AC and Non-AC tourist vehicles, one-way drop taxi Neyveli, acting driver services, Tempo Traveller, and coach hire by SKT Travels."
         />
+        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/travels" />
       </Helmet>
 
       <ServiceHero

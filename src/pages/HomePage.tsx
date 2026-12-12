@@ -13,6 +13,7 @@ export function HomePage() {
       <Helmet>
         <title>{siteConfig.title}</title>
         <meta name="description" content={siteConfig.description} />
+        <link rel="canonical" href={`${siteConfig.domain}/home`} />
       </Helmet>
 
       <HeroBoard priority>

@@ -91,6 +91,28 @@ export function AppRoutes() {
       />
 
       <Route
+        path="/prop"
+        element={
+          <MainLayout>
+            <Suspense fallback={<PageLoader message="Loading Proprietor & Association..." />}>
+              <ProprietorPage />
+            </Suspense>
+          </MainLayout>
+        }
+      />
+
+      <Route
+        path="/about"
+        element={
+          <MainLayout>
+            <Suspense fallback={<PageLoader message="Loading About SKT Neyveli..." />}>
+              <ProprietorPage />
+            </Suspense>
+          </MainLayout>
+        }
+      />
+
+      <Route
         path="/contact"
         element={
           <MainLayout>

@@ -1,6 +1,5 @@
 import { Helmet } from 'react-helmet-async';
 import { transportAssets } from '@/config/assetConfig';
-import { contactConfig } from '@/config/contactConfig';
 import { transportPageData } from '@/config/servicesConfig';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -13,11 +12,12 @@ export function TransportPage() {
   return (
     <>
       <Helmet>
-        <title>Goods Transportation Services | {contactConfig.shortName}</title>
+        <title>Goods Transport Service in Neyveli | SKT Transports</title>
         <meta
           name="description"
-          content="Open vehicles, closed container trucks, light commercial pickups, and heavy goods vehicle hiring from Neyveli Sri Krishna Transports."
+          content="Best goods transport service in Neyveli & Vadakuthu. Open vehicles, closed container trucks, pickups, and regular transport from Neyveli to Chennai, Pondicherry & Coimbatore."
         />
+        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/transport" />
       </Helmet>
 
       <ServiceHero
@@ -26,6 +26,7 @@ export function TransportPage() {
         description={transportPageData.intro}
         context="transport"
         enquiryLabel="Enquire Transport on WhatsApp"
+        highlightNote="Regular Transport Service: Neyveli to Chennai, Pondicherry & Coimbatore"
       />
 
       <section aria-label="Goods Transportation Offerings" className="py-4 sm:py-6">

@@ -129,10 +129,19 @@ export const travelsPageData = {
       id: 'multiple-travel-options',
       title: 'Multiple Vehicle Options for Different Travel Needs',
       description:
-        'Choose from compact sedans, spacious 7-seater MPVs, or executive group travellers based on passenger count and luggage requirements.',
-      image: travelsAssets[0],
-      highlights: ['Solo & Family Rides', 'Group & Pilgrimage Vans', 'Luggage Carrier Support'],
+        'Choose from compact sedans, spacious MPVs, executive vans, or tourist coach buses based on your passenger count and trip itinerary.',
+      image: travelsAssets[4],
+      highlights: ['Solo & Family Rides', 'Tourist Coaches & Buses', 'Luggage Carrier Support'],
       enquirySubject: 'Multiple Vehicle Options',
+    },
+    {
+      id: 'tempo-traveller-group-vans',
+      title: 'Tempo Traveller & Group Van Services',
+      description:
+        'Spacious Force Tempo Traveller vans with curtained windows and comfortable group seating for family outings, temple tours, and corporate travel.',
+      image: travelsAssets[5],
+      highlights: ['Comfortable Group Seating', 'Curtained Cabin Windows', 'Family & Pilgrimage Trips'],
+      enquirySubject: 'Tempo Traveller & Group Van Services',
     },
   ] satisfies ServiceOffering[],
 };
@@ -189,20 +198,20 @@ export const packersMoversPageData = {
     'Based on our actual relocation operations, Neyveli Sri Krishna Packers & Movers handles protective wrapping, systematic carton preparation, careful furniture handling, and enclosed container loading for household and office moves.',
   offerings: [
     {
-      id: 'protective-wrapping',
-      title: 'Protective Stretch-Film, Foam & Carton Packing',
+      id: 'packing-materials',
+      title: 'Packing Materials',
       description:
-        'Household furniture, home appliances, and delicate items are wrapped indoors and outdoors using stretch film, foam sheets, and numbered cartons with orientation markings.',
+        'Protective foam wrap rolls, corrugated cardboard sheets, stretch-film rolls, and heavy-duty sealing tapes used to cushion and safeguard household furniture, electronics, and fragile items.',
       image: packersMoversAssets[0],
-      highlights: ['Stretch-Film & Foam Wrapping', 'Numbered Moving Cartons', 'Appliance Orientation Care'],
-      enquirySubject: 'Household Packing & Wrapping',
+      highlights: ['Foam & Bubble Wrap Rolls', 'Corrugated Sheets & Cartons', 'Stretch Film & Heavy Tapes'],
+      enquirySubject: 'Packing Materials & Wrapping',
     },
     {
       id: 'container-loading',
       title: 'Closed-Container Loading & Organized Stacking',
       description:
         'Packed household goods, cartons, and furniture are systematically stacked inside enclosed blue container vehicles to keep belongings sheltered from dust and weather.',
-      image: packersMoversAssets[5],
+      image: packersMoversAssets[6],
       highlights: ['Weather-Sealed Containers', 'Organized Space Stacking', 'Coordinated Loading Team'],
       enquirySubject: 'Closed-Container Shifting',
     },
@@ -211,7 +220,7 @@ export const packersMoversPageData = {
       title: 'Door-to-Door Residential & Two-Wheeler Shifting',
       description:
         'Complete doorstep shifting from apartments and independent homes, accommodating boxed essentials, large furniture, appliances, and wrapped two-wheelers in one organized load.',
-      image: packersMoversAssets[9],
+      image: packersMoversAssets[10],
       highlights: ['Apartment & Home Pickup', 'Wrapped Two-Wheeler Transit', 'On-Site Supervision'],
       enquirySubject: 'Residential & Two-Wheeler Shifting',
     },
@@ -220,7 +229,7 @@ export const packersMoversPageData = {
       title: 'Custom Move Assessment & Quotation',
       description:
         'Share your pickup location, destination, floor access, and inventory list with our team so we can arrange the right container size, packing material, and crew for your move.',
-      image: packersMoversAssets[1],
+      image: packersMoversAssets[2],
       highlights: ['Right-Sized Container Selection', 'Clear Pre-Move Planning', 'Direct WhatsApp Coordination'],
       enquirySubject: 'Custom Relocation Quote',
     },
