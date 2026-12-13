@@ -25,7 +25,7 @@ import transport13 from '@assets/Transport/13.jpeg';
 import transport14 from '@assets/Transport/14.jpeg';
 import transportFleet from '@assets/Transport/WhatsApp Image 2026-12-05 at 10.49.59 PM.jpeg';
 
-import pack1 from '@assets/Pck_&_Mov/1.jpeg';
+import packAddOn from '@assets/Pck_&_Mov/Add on .jpeg';
 import pack2 from '@assets/Pck_&_Mov/2.jpeg';
 import pack3 from '@assets/Pck_&_Mov/3.jpeg';
 import pack4 from '@assets/Pck_&_Mov/4.jpeg';
@@ -231,12 +231,10 @@ export const packersMoversAssets: GalleryAsset[] = [
     category: 'Packing Materials',
   },
   {
-    id: 'pack-bubble-stretch-wrap',
-    src: pack1,
-    alt: 'Household furniture and appliances wrapped in protective stretch film and bubble wrap',
-    title: 'Multi-Layer Furniture Wrapping',
-    caption: 'Careful stretch-film and cushioned wrapping to protect furniture surfaces.',
-    category: 'Protective Packing',
+    id: 'pack-skt-packers-movers',
+    src: packAddOn,
+    alt: 'Neyveli SKT Packers and Movers team and transport vehicles in Neyveli',
+    title: 'Packers and Movers',
   },
   {
     id: 'pack-labeled-cartons',
