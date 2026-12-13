@@ -27,6 +27,7 @@ export function TransportPage() {
         context="transport"
         enquiryLabel="Enquire Transport on WhatsApp"
         highlightNote="Regular Transport Service: Neyveli to Chennai, Pondicherry & Coimbatore"
+        secondaryHighlightNote="All Over India Vehicle Suppliers"
       />
 
       <section aria-label="Goods Transportation Offerings" className="py-4 sm:py-6">

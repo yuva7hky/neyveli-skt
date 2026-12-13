@@ -1,4 +1,4 @@
-import { Route } from 'lucide-react';
+import { Globe, Route } from 'lucide-react';
 import { HeroBoard } from '@/components/home/HeroBoard';
 import { WhatsAppButton } from '@/components/common/WhatsAppButton';
 import { CallButton } from '@/components/common/CallButton';
@@ -12,6 +12,7 @@ interface ServiceHeroProps {
   context: EnquiryPageContext;
   enquiryLabel?: string;
   highlightNote?: string;
+  secondaryHighlightNote?: string;
 }
 
 export function ServiceHero({
@@ -21,6 +22,7 @@ export function ServiceHero({
   context,
   enquiryLabel = 'Enquire Now on WhatsApp',
   highlightNote,
+  secondaryHighlightNote,
 }: ServiceHeroProps) {
   return (
     <HeroBoard priority>
@@ -55,15 +57,30 @@ export function ServiceHero({
           />
         </div>
 
-        {highlightNote && (
-          <div className="clay-blush-panel mt-3 flex w-full max-w-xl items-center justify-center gap-2 border border-brand-maroon/20 px-3 py-2 text-center shadow-sm sm:mt-5 sm:gap-2.5 sm:px-4 sm:py-2.5">
-            <Route
-              className="hidden h-4 w-4 shrink-0 text-brand-maroon sm:block"
-              aria-hidden="true"
-            />
-            <p className="font-display text-[10.5px] font-bold leading-snug text-brand-maroon sm:text-sm">
-              {highlightNote}
-            </p>
+        {(highlightNote || secondaryHighlightNote) && (
+          <div className="mt-3 flex w-full max-w-xl flex-col gap-2 sm:mt-5">
+            {highlightNote && (
+              <div className="clay-blush-panel flex w-full items-center justify-center gap-2 border border-brand-maroon/20 px-3 py-2 text-center shadow-sm sm:gap-2.5 sm:px-4 sm:py-2.5">
+                <Route
+                  className="hidden h-4 w-4 shrink-0 text-brand-maroon sm:block"
+                  aria-hidden="true"
+                />
+                <p className="font-display text-[10.5px] font-bold leading-snug text-brand-maroon sm:text-sm">
+                  {highlightNote}
+                </p>
+              </div>
+            )}
+            {secondaryHighlightNote && (
+              <div className="clay-blush-panel flex w-full items-center justify-center gap-2 border border-brand-maroon/20 px-3 py-2 text-center shadow-sm sm:gap-2.5 sm:px-4 sm:py-2.5">
+                <Globe
+                  className="hidden h-4 w-4 shrink-0 text-brand-maroon sm:block"
+                  aria-hidden="true"
+                />
+                <p className="font-display text-[10.5px] font-bold leading-snug text-brand-maroon sm:text-sm">
+                  {secondaryHighlightNote}
+                </p>
+              </div>
+            )}
           </div>
         )}
       </div>
