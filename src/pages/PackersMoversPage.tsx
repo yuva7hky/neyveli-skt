@@ -1,6 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { ClipboardList } from 'lucide-react';
 import { packersMoversAssets } from '@/config/assetConfig';
+import { siteConfig } from '@/config/siteConfig';
 import { packersMoversPageData } from '@/config/servicesConfig';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -19,7 +20,7 @@ export function PackersMoversPage() {
           name="description"
           content="Best packers and movers in Neyveli. Quality packing materials, protective wrapping, closed-container loading, and residential shifting by SKT."
         />
-        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/packers-movers" />
+        <link rel="canonical" href={`${siteConfig.domain}/packers-movers`} />
       </Helmet>
 
       <ServiceHero

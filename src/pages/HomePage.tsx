@@ -5,15 +5,21 @@ import { ServicesSection } from '@/components/home/ServicesSection';
 import { WhyChooseUs } from '@/components/home/WhyChooseUs';
 import { ContactCTA } from '@/components/home/ContactCTA';
 
-export function HomePage() {
+interface HomePageProps {
+  canonicalPath?: '/' | '/home';
+}
+
+export function HomePage({ canonicalPath = '/home' }: HomePageProps) {
   const { headingPrefix, headingHighlight, description } = siteConfig.introSection;
+  const canonicalUrl =
+    canonicalPath === '/' ? `${siteConfig.domain}/` : `${siteConfig.domain}/home`;
 
   return (
     <>
       <Helmet>
         <title>{siteConfig.title}</title>
         <meta name="description" content={siteConfig.description} />
-        <link rel="canonical" href={`${siteConfig.domain}/home`} />
+        <link rel="canonical" href={canonicalUrl} />
       </Helmet>
 
       <HeroBoard priority>

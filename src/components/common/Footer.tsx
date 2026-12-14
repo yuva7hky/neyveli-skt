@@ -69,7 +69,8 @@ export function Footer() {
               </div>
             </div>
             <p className="text-xs leading-relaxed text-brand-slate">
-              Reg. No: {contactConfig.registrationNumber} • GST No: {contactConfig.gstNumber} •{' '}
+              Srikrishna Travels &amp; Transport (SKT Neyveli) • Reg. No:{' '}
+              {contactConfig.registrationNumber} • GST No: {contactConfig.gstNumber} •{' '}
               {contactConfig.nlcilRegistration}
             </p>
           </div>

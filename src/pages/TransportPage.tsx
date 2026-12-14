@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { transportAssets } from '@/config/assetConfig';
+import { siteConfig } from '@/config/siteConfig';
 import { transportPageData } from '@/config/servicesConfig';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -17,7 +18,7 @@ export function TransportPage() {
           name="description"
           content="Best goods transport service in Neyveli & Vadakuthu. Open vehicles, closed container trucks, pickups, and regular transport from Neyveli to Chennai, Pondicherry & Coimbatore."
         />
-        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/transport" />
+        <link rel="canonical" href={`${siteConfig.domain}/transport`} />
       </Helmet>
 
       <ServiceHero

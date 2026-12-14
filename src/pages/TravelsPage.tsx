@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { travelsAssets } from '@/config/assetConfig';
+import { siteConfig } from '@/config/siteConfig';
 import { travelsPageData } from '@/config/servicesConfig';
 import { Container } from '@/components/ui/Container';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -17,7 +18,7 @@ export function TravelsPage() {
           name="description"
           content="Best travels in Neyveli: AC and Non-AC tourist vehicles, one-way drop taxi Neyveli, acting driver services, Tempo Traveller, and coach hire by SKT Travels."
         />
-        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/travels" />
+        <link rel="canonical" href={`${siteConfig.domain}/travels`} />
       </Helmet>
 
       <ServiceHero

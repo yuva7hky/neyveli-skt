@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://neyvelisktravelstransportspm.in/sitemap.xml
+Sitemap: https://www.neyvelisktravelstransportspm.in/sitemap.xml

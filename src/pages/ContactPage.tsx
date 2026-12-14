@@ -6,6 +6,7 @@ import { toast } from 'sonner';
 import { Mail, MapPin, Phone, Send, ShieldCheck, UserCheck } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import { contactConfig } from '@/config/contactConfig';
+import { siteConfig } from '@/config/siteConfig';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { SectionHeading } from '@/components/ui/SectionHeading';
@@ -80,7 +81,7 @@ Please contact me with further information.`;
           name="description"
           content={`Contact SKT - ${contactConfig.businessName} at Opp. NLC Arch Gate, Vadakuthu, Neyveli. Call ${contactConfig.phoneDisplay}, WhatsApp ${contactConfig.whatsappDisplay}, or email ${contactConfig.email}.`}
         />
-        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/contact" />
+        <link rel="canonical" href={`${siteConfig.domain}/contact`} />
       </Helmet>
 
       <section className="py-7 sm:py-10">

@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
 import { useReducedMotion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { brandAssets } from '@/config/assetConfig';
 import { Button } from '@/components/ui/Button';
+import { MainLayout } from '@/layouts/MainLayout';
+import { HomePage } from '@/pages/HomePage';
 
 export function IntroPage() {
   const navigate = useNavigate();
@@ -15,6 +16,15 @@ export function IntroPage() {
   const goToHome = useCallback(() => {
     navigate('/home', { replace: true });
   }, [navigate]);
+
+  useEffect(() => {
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, []);
 
   useEffect(() => {
     if (prefersReducedMotion) {
@@ -37,21 +47,22 @@ export function IntroPage() {
 
   return (
     <>
-      <Helmet>
-        <title>SKT - Sri Krishna Travels, Transports &amp; Packers and Movers in Neyveli</title>
-        <meta
-          name="description"
-          content="Welcome to SKT - Sri Krishna Travels, Transports & Packers and Movers in Neyveli, Tamil Nadu."
-        />
-        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/" />
-      </Helmet>
+      {/* Render full semantic Home content in DOM for search crawlers on / */}
+      <MainLayout>
+        <HomePage canonicalPath="/" />
+      </MainLayout>
 
-      <main className="relative flex h-[100dvh] w-full items-center justify-center overflow-hidden bg-white p-0">
+      {/* Full-viewport white intro video overlay for visitors */}
+      <div
+        role="region"
+        aria-label="Neyveli Sri Krishna Travels intro presentation"
+        className="fixed inset-0 z-50 flex h-[100dvh] w-full items-center justify-center overflow-hidden bg-white p-0"
+      >
         {prefersReducedMotion ? (
           <div className="flex max-w-md flex-col items-center px-6 text-center">
             <img
               src={brandAssets.sktLogo}
-              alt="Neyveli Sri Krishna Travels Logo"
+              alt="SKT - Sri Krishna Travels Neyveli Logo"
               className="h-36 w-auto object-contain sm:h-44"
             />
           </div>
@@ -74,7 +85,7 @@ export function IntroPage() {
               <div className="absolute inset-0 flex flex-col items-center justify-center bg-white/95 px-6 text-center">
                 <img
                   src={brandAssets.sktLogo}
-                  alt="Neyveli Sri Krishna Travels Logo"
+                  alt="SKT - Sri Krishna Travels Neyveli Logo"
                   className="h-32 w-auto object-contain sm:h-40"
                 />
                 <Button onClick={goToHome} size="lg" className="mt-6">
@@ -85,7 +96,7 @@ export function IntroPage() {
             )}
           </>
         )}
-      </main>
+      </div>
     </>
   );
 }

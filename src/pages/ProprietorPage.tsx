@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { contactConfig } from '@/config/contactConfig';
+import { siteConfig } from '@/config/siteConfig';
 import { HeroBoard } from '@/components/home/HeroBoard';
 import { ProprietorProfile } from '@/components/proprietor/ProprietorProfile';
 import { AssociationGallery } from '@/components/proprietor/AssociationGallery';
@@ -16,7 +17,7 @@ export function ProprietorPage() {
           name="description"
           content={`Proprietor ${contactConfig.proprietorName} and ${contactConfig.associationName} gallery for SKT - Sri Krishna Travels in Neyveli, Tamil Nadu.`}
         />
-        <link rel="canonical" href="https://neyvelisktravelstransportspm.in/proprietor" />
+        <link rel="canonical" href={`${siteConfig.domain}/proprietor`} />
       </Helmet>
 
       <HeroBoard priority>

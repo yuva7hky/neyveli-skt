@@ -1,5 +1,5 @@
 export const siteConfig = {
-  domain: 'https://neyvelisktravelstransportspm.in',
+  domain: 'https://www.neyvelisktravelstransportspm.in',
   title: 'SKT - Sri Krishna Travels, Transports & Packers and Movers in Neyveli',
   shortTitle: 'SKT Neyveli',
   tagline: 'Your Trusted Partner for Every Journey & Every Move.',
