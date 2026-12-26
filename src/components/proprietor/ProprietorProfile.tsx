@@ -9,21 +9,35 @@ import { buildWhatsAppUrl } from '@/services/whatsappService';
 import { getMailtoHref, getTelHref } from '@/utils/formatters';
 
 export function ProprietorProfile() {
-  const { proprietorPortrait, proprietorStageTrophy } = proprietorAssets;
+  const { proprietorOffice, proprietorPortrait, proprietorStageTrophy } = proprietorAssets;
 
   return (
     <section aria-labelledby="proprietor-heading" className="py-6 sm:py-10">
       <Container>
         <div className="clay-surface overflow-hidden p-5 sm:p-8">
           <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-8">
-            {/* Proprietor Photographs */}
+            {/* Proprietor Photographs: Office first, followed by the 2 remaining photos below */}
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:col-span-6">
+              <div className="overflow-hidden rounded-2xl border border-brand-maroon/10 bg-brand-cream shadow-sm sm:col-span-2">
+                <div className="aspect-[4/3] w-full overflow-hidden">
+                  <img
+                    src={proprietorOffice.src}
+                    alt={proprietorOffice.alt}
+                    loading="eager"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <p className="p-2.5 text-center text-[11px] font-medium text-brand-slate">
+                  {proprietorOffice.caption}
+                </p>
+              </div>
+
               <div className="overflow-hidden rounded-2xl border border-brand-maroon/10 bg-brand-cream shadow-sm">
                 <div className="aspect-[4/3] w-full overflow-hidden">
                   <img
                     src={proprietorPortrait.src}
                     alt={proprietorPortrait.alt}
-                    loading="eager"
+                    loading="lazy"
                     className="h-full w-full object-cover object-top"
                   />
                 </div>

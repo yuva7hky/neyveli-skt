@@ -1,4 +1,5 @@
-import boardImage from '@assets/Board.jpeg';
+import boardImage from '@assets/SKT board.jpeg';
+import officeImage from '@assets/SKT office.jpeg';
 import navBarLogo from '@assets/Nav_Bar_logo.png';
 import sktLogo from '@assets/SKT_logo.png';
 import introVideo from '@assets/SKT_Intro.mp4';
@@ -335,6 +336,13 @@ export const packersMoversAssets: GalleryAsset[] = [
 ];
 
 export const proprietorAssets = {
+  proprietorOffice: {
+    id: 'prop-skt-office',
+    src: officeImage,
+    alt: 'S. Krishnamoorthy at the Neyveli Sri Krishna Travels office desk, Vadakuthu, Neyveli',
+    title: 'Neyveli SKT Office',
+    caption: 'Proprietor S. Krishnamoorthy at the Neyveli Sri Krishna Travels office.',
+  },
   proprietorPortrait: {
     id: 'prop-krishnamoorthy-portrait',
     src: prop1,
